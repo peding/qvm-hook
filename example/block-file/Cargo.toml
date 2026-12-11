@@ -1,0 +1,12 @@
+[package]
+name = "block-file"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "block_file"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+env_logger = { version = "0.11.11", default-features = false }
+qmem = { git = "https://github.com/peding/qmem", version = "0.2.0", features = ["qvm"] }
